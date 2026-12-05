@@ -1,0 +1,14 @@
+{
+  "slug": "KaplanskyQuadraticForms",
+  "issue": "TuriMath/kaplansky-quadratic-forms-theorem#1",
+  "tier": 3,
+  "source": "Kaplansky, The forms x^2+32y^2 and x^2+64y^2, Proc. AMS 131 (2003); Wikipedia 'Kaplansky's theorem on quadratic forms'",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["jacobiSym.quadratic_reciprocity_one_mod_four'", "jacobiSym.at_two", "jacobiSym.mod_left'", "legendreSym.eq_pow", "Nat.Prime.sq_add_sq", "ZMod.exists_sq_eq_neg_two_iff", "Real.exists_int_int_abs_mul_sub_le", "ZMod.χ₈_nat_eq_if_mod_eight", "ZMod.neg_one_ne_one"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved elementarily, no quartic reciprocity needed. For p = 1 mod 8 let t = 2^((p-1)/4) in ZMod p (=±1). Rep64 iff t=1 (Gauss), Rep32 iff t=(-1)^((p-1)/8), via Jacobi-symbol computations of (1+i) with i=b/a for p=a^2+b^2, and of s=x/(2w) for p=x^2+8w^2. x^2+2z^2 representation of p=1 mod 8 proved from Dirichlet approximation (Thue), as Mathlib has none. Proof.lean proves B.Statement and transfers to A via Equiv."
+}

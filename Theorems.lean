@@ -2,3 +2,4 @@
 import Theorems.KaplanskyQuadraticForms.A
 import Theorems.KaplanskyQuadraticForms.B
 import Theorems.KaplanskyQuadraticForms.Equiv
+import Theorems.KaplanskyQuadraticForms.Proof
