@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+bd0b8ed3718ae1b19cd34d258d7137faa22e768a0db70fd0f3a8c25326699681  Theorems/KaplanskyQuadraticForms/A.lean
+c0794f29827722938bc86ff8f15f441e45722019da46c40790cee41b2f10d810  Theorems/KaplanskyQuadraticForms/B.lean
+a761d9fde58d78d9164b08dbc3a63bc4124542bf7798f548f6bbf8d8c1542c92  Theorems/KaplanskyQuadraticForms/Equiv.lean
